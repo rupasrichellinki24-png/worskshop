@@ -1,0 +1,6 @@
+I developed a real-time Weather Dashboard using asynchronous JavaScript and a public REST API. 
+The application uses the Fetch API with async/await to retrieve live weather data based on the city name entered by the user. 
+It parses and dynamically displays weather information from nested JSON responses, including temperature, humidity, wind speed, weather conditions, and location details.
+I implemented comprehensive error handling to manage invalid city names, network failures, and API errors, ensuring a smooth user experience. 
+The search functionality allows users to quickly retrieve accurate, real-time weather information for any city.
+The dashboard features a responsive and user-friendly interface, providing reliable live weather metrics based on user input.
