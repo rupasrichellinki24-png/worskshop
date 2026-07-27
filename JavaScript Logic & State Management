@@ -1,0 +1,6 @@
+I developed an interactive client-side To-Do List application using JavaScript to demonstrate DOM manipulation, event handling, and state management. 
+The application includes full CRUD (Create, Read, Update, Delete) functionality, allowing users to add, edit, mark as completed, and delete tasks. 
+I implemented window.localStorage to automatically save and retrieve task data, ensuring tasks persist across browser reloads. 
+The application also features advanced task filtering (All, Active, and Completed) for better task organization.
+Dynamic DOM elements and event delegation were used to efficiently handle user interactions and improve performance. 
+The project is fully responsive, user-friendly, and provides a seamless task management experience.
